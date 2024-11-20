@@ -123,6 +123,32 @@ Use the command line command "ls" in the Mac terminal to get a listing of the di
 
 Use the command line to navigate into the clone repository using the "cd" command.  This works the same on Mac or Windows.
 
+```
+cd inet4031-module1-introduction
+```
+
+Viewing the files via the command line (Windows dir shown - on the Mac use the command "ls", in Windows Powershell we could've also used ls)
+
+Viewing the repo with the command line.
+
+![intherepo](https://github.com/user-attachments/assets/270dd1bf-3b7b-4cc5-aff7-8c17d23f1a08)
+
+Viewing the repo with the GUI
+
+![guirepofiles](https://github.com/user-attachments/assets/39047e8d-b867-4100-af33-67ce501e9166)
+
+Since we cloned the repo from GitHub, it should have the same files:
+
+![repofiles](https://github.com/user-attachments/assets/c3cc5f8a-600b-4fef-ab94-121670103248)
+
+
+
+
+
+
+
+
+
 
 
 
