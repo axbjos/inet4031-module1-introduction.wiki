@@ -48,9 +48,13 @@ MAKE SURE you select the "Add python.exe to PATH" option.  Check that box, othew
 
 ![pythonpath](https://github.com/user-attachments/assets/7d84f2a0-d4cb-4172-b96f-ec582f966da7)
 
+Once installed, open a terminal, navigate to the inet4031-module1-introduction repo and run the Python program shown in the screenshot below:
 
+![runningpython](https://github.com/user-attachments/assets/0ce3134b-62d1-47d9-9ff3-7b2070fa2903)
 
+### LAB 1 - STEP 6 - SUBMISSION ITEM #7
 
+Add a screenshot of the Python code successfully running.
 
 
 
