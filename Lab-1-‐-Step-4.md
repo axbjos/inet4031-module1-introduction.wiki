@@ -121,7 +121,12 @@ Use the command line command "ls" in the Mac terminal to get a listing of the di
 
 ## Finally
 
-Use the command line to navigate into the clone repository using the "cd" command.  This works the same on Mac or Windows.
+Use the command line and GUI to navigate into the cloned GitHub repository using the "cd" command.  This works the same on Mac or Windows.
+
+Key Concepts
+- When we clone a GitHub repo a copy of that repo is stored on our Windows or Mac as a folder/directory. This is now our "local" copy of the repo. AKA - the Local Repo
+- The repo out on GitHub we cloned from is called the "remote" repo.
+- But as we'll see in upcoming Lab work, a local repo has special powers. The Git software we installed knows this directory is a Git repo and will manage our changes for us.
 
 ```
 cd inet4031-module1-introduction
