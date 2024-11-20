@@ -89,7 +89,7 @@ We do use different terminology though...
 - Command Line - groupings of files are called "Directories"
 
 
-### Lab 1 - Step 4 - Submission #2
+### LAB 1 - STEP 4 - SUBMISSION #4
 
 Use the File Explorer (Windows) or the Finder (Mac) to locate your "home" folder.  Take a screenshot.  Do you see the Folder/Directory of the Repository you cloned using git?  You should.  On your machine duplicate what I am doing in the following example.  
 
