@@ -10,4 +10,4 @@ Open two tabs side by side in Visual Studio Code. One for the user-processing.py
 
 It should look like this:
 
-<img width="1175" alt="Screenshot 2024-11-20 at 5 02 43 PM" src="https://github.com/user-attachments/assets/85834cff-479d-41e6-8970-e87d1e626963">
+<img width="1175" alt="Screenshot 2024-11-20 at 5 02 43 PM" src="https://github.com/user-attachments/assets/66d2a39f-750f-48e6-87ff-8fafb5ed551d">
