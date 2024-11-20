@@ -36,6 +36,7 @@ Mac
 
 Windows
 
+![pwdcommand](https://github.com/user-attachments/assets/66401a4f-ba27-4872-acde-17aae3b85f9f)
 
 
 
