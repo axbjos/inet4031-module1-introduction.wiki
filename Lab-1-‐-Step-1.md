@@ -2,7 +2,7 @@
 
 Create an account on [GitHub (github.com)](http://github.com/).
 
-LAB 1 - SUBMISSION ITEM #1 
+### LAB 1 - SUBMISSION ITEM #1 
 
 Please add this to the Submission document for this assignment.
 
