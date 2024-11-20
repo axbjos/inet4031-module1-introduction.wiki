@@ -119,6 +119,12 @@ Use the command line command "ls" in the Mac terminal to get a listing of the di
 <img width="914" alt="Screenshot 2024-11-20 at 4 06 18 PM" src="https://github.com/user-attachments/assets/501d8ea9-f1d5-446a-a4fb-f3a68e4e13ac">
 
 
+## Finally
+
+Use the command line to navigate into the clone repository using the "cd" command.  This works the same on Mac or Windows.
+
+
+
 
 
 
