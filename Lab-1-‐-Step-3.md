@@ -14,6 +14,8 @@ Key concepts:
 
 We need to make sure Git is installed on your system.  When complete you should have a new command-line command "git."
 
+Instructions are provided for both Mac and Windows below.
+
 ## Mac OS
 
 Open up the MacOS "Terminal."  If you don't know where it is at, search for "terminal."
