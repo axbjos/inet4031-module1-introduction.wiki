@@ -28,7 +28,43 @@ Since you are not the user "jaxberg" nor is your Mac named "Joes-MacBook-Pro" (u
 
 Type in the command "git"
 
+```
+git
+```
+
 If you get the following back, it means "Git" is already installed.  Proceed to the next step.  If Git is not installed, your Mac should automatically ask you if you like to install the "Developer Tools."  Have it install the standard suite of Mac developer tools.  Move on to the next step.
 
 <img width="1369" alt="Screenshot 2024-11-20 at 3 11 36 PM" src="https://github.com/user-attachments/assets/2fbce77f-cc13-4cfa-852a-5bbc3214eee2">
+
+## Windows
+
+Windows does not come with Git installed by default.  Go to the following website:
+
+[git-scm.org](git-scm.org)
+
+"scm" means "source code manager.  And manage we will this semester.
+
+- Click on the big "Download for Windows" button.
+- Download the 64-bit Standalone version installer.
+- Git will ask you a rediculous amount of questions as you install - it is safe to answer the defaults.
+
+When complete open up the Windows "Terminal."  Search for it like this:
+
+![searchforterm](https://github.com/user-attachments/assets/69ee025a-218e-45b0-9544-41ce9164f966)
+
+Then open up the Terminal - Windows will likely default to "Powershell".  Unless your user name is also jaxberg, you will see something different in your prompt.
+
+![terminalopen](https://github.com/user-attachments/assets/28145f3d-c266-47aa-949d-d3e095bf17c7)
+
+Type in the command "git"
+
+```
+git
+```
+
+If you get an error.  Something went wrong with the installer.  Maybe reboot and try it again.
+
+If you get "stuff back" where git is showing you all of its options - you are good:
+
+![gitworks](https://github.com/user-attachments/assets/aecf159d-9246-45c9-a9ae-6ee0d97b22f2)
 
