@@ -1,0 +1,14 @@
+# Step 2 - A Professional GitHub
+
+In this step make your GitHub look professional. (or at least get started at it)
+
+Review the Instructors GitHub here: [Joe Axberg's GitHubLinks to an external site.](https://github.com/axbjos)
+
+Update your GitHub:
+
+- Upload a picture or graphic that isn't dumb.
+- Edit your profile with a description of who you are.  For example "Student in the IT Infrastructure Bachelor of Applied Science Degree at the University of Minnesota"
+- If you have a REAL company name add that, if not leave it blank.
+- Only display your Email or a Personal website if you want to.  There is no course requirement to do so.
+- Edit your GitHub's main page README file.  Notice that the Instructor has a list of things display.  A hello, things he is interested - in, things he is interested in collaborating with others on, etc.  Consider adding some stuff to this section.  Don't post stuff like "I really want a job bad". That makes you look sad and lonely.
+- Put your GitHub profile description in your assignment document as well.
