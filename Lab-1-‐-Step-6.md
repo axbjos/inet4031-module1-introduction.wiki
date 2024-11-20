@@ -26,6 +26,8 @@ Now open a terminal and navigate to the repository.  You should see something li
 
 <img width="906" alt="Screenshot 2024-11-20 at 5 06 56 PM" src="https://github.com/user-attachments/assets/ce840ce0-cf5d-45d4-94f7-7422ea81731d">
 
+<br><br>
+
 **Mac**
 
 Your Mac should already have Python installed.  You will need to use "python3" like this:
@@ -33,6 +35,8 @@ Your Mac should already have Python installed.  You will need to use "python3" l
 ```
 python3 user-processing.py
 ```
+
+<br><br>
 
 **Windows**
 
