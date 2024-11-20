@@ -33,11 +33,14 @@ python3 user-processing.py
 ```
 
 **Windows**
+![pythonpath](https://github.com/user-attachments/assets/7d84f2a0-d4cb-4172-b96f-ec582f966da7)
 
 You might not have Python installed.  If it is not installed got to the [Python Website](python.org)
 
 Download the installer and run it.
 
-MAKE SURE you select
+MAKE SURE you select the "Add PYTHON to PATH" option.  Othewise you'll have issues.
+
+
 
 
