@@ -2,7 +2,7 @@
 
 In this step make your GitHub look professional. (or at least get started at it)
 
-### LAB 1 - SUBMISSION ITEM #2
+### LAB 1 - STEP 2 - SUBMISSION ITEM #2
 
 Review the Instructors GitHub here: [Joe Axberg's GitHubLinks to an external site.](https://github.com/axbjos)
 
