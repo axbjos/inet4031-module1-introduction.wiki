@@ -15,3 +15,29 @@ Open two tabs side by side in Visual Studio Code. One for the user-processing.py
 Add a screenshot to your document.  It should look like this:
 
 <img width="1175" alt="Screenshot 2024-11-20 at 5 02 43 PM" src="https://github.com/user-attachments/assets/66d2a39f-750f-48e6-87ff-8fafb5ed551d">
+
+<br><br>
+
+Now open a terminal and navigate to the repository.  You should see something like this (Windows will be similar)
+
+<img width="906" alt="Screenshot 2024-11-20 at 5 06 56 PM" src="https://github.com/user-attachments/assets/ce840ce0-cf5d-45d4-94f7-7422ea81731d">
+
+Run the Python code.  
+
+**Mac**
+
+Your Mac should already have Python installed.  You will need to use "python3" like this:
+
+```
+python3 user-processing.py
+```
+
+**Windows**
+
+You might not have Python installed.  If it is not installed got to the [Python Website](python.org)
+
+Download the installer and run it.
+
+MAKE SURE you select
+
+
