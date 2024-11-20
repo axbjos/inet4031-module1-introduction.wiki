@@ -93,8 +93,14 @@ We do use different terminology though...
 
 Use the File Explorer (Windows) or the Finder (Mac) to locate your "home" folder.  Take a screenshot.  Do you see the Folder/Directory of the Repository you cloned using git?  You should.
 
-Examples:
+**Examples**
 
+Windows
+![fileexplorer](https://github.com/user-attachments/assets/2291e0a3-978b-424d-835f-97b536eba4ea)
+
+
+
+![directorylist](https://github.com/user-attachments/assets/62db77bb-f23c-40e4-ba5c-9a5af05ad207)
 
 
 
