@@ -24,7 +24,7 @@ Once the Terminal is opened you should see a window like this:
 
 <img width="985" alt="Screenshot 2024-11-20 at 3 09 35 PM" src="https://github.com/user-attachments/assets/3c1446f1-7aa2-4fd5-9fb3-953518d7cab9">
 
-Since you are not the user "jaxberg" nor is your Mac named "Joes-MacBook-Pro" (unless for some super weird reason it is) you will see a different "prompt".  The command line is awaiting you to type in a command.
+Since you are not the user "jaxberg" nor is your Mac likely to be named "Joes-MacBook-Pro" (unless for some super weird reason it is) you will see a different "prompt".  The command line is awaiting you to type in a command.
 
 Type in the command "git"
 
