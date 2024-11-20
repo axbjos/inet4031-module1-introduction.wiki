@@ -6,6 +6,7 @@ First, use Visual Studio Code to open the inet4031-module1-introduction folder t
 
 <img width="1176" alt="Screenshot 2024-11-20 at 5 01 04 PM" src="https://github.com/user-attachments/assets/6fb46201-72e9-42a9-ad73-1506e09e123b">
 
+</br></br>
 
 Open two tabs side by side in Visual Studio Code. One for the user-processing.py file and another for the list-of-users.html
 
