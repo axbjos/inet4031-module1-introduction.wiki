@@ -89,18 +89,32 @@ We do use different terminology though...
 - Command Line - groupings of files are called "Directories"
 
 
-### Step 4 - Submission #2**
+### Step 4 - Submission #2
 
-Use the File Explorer (Windows) or the Finder (Mac) to locate your "home" folder.  Take a screenshot.  Do you see the Folder/Directory of the Repository you cloned using git?  You should.
+Use the File Explorer (Windows) or the Finder (Mac) to locate your "home" folder.  Take a screenshot.  Do you see the Folder/Directory of the Repository you cloned using git?  You should.  On your machine duplicate what I am doing in the following example.  
+
+Add two screenshots to your document:
+
+- Screenshot of the GUI where we see the inet4031-module1-introduction Git repo.
+- Screenshot of the Command Line showing the inet4031-module1-introduction Git repo.
 
 **Examples**
 
 Windows
+
 ![fileexplorer](https://github.com/user-attachments/assets/2291e0a3-978b-424d-835f-97b536eba4ea)
 
 
-
 ![directorylist](https://github.com/user-attachments/assets/62db77bb-f23c-40e4-ba5c-9a5af05ad207)
+
+
+Mac
+
+<img width="921" alt="Screenshot 2024-11-20 at 4 07 26 PM" src="https://github.com/user-attachments/assets/a2b03eb2-51ea-41fb-9ab3-39e85cebfb21">
+
+
+<img width="914" alt="Screenshot 2024-11-20 at 4 06 18 PM" src="https://github.com/user-attachments/assets/501d8ea9-f1d5-446a-a4fb-f3a68e4e13ac">
+
 
 
 
