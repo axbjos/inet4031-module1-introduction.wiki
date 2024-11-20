@@ -1,4 +1,4 @@
-# Step 1
+# Step 3
 
 Make sure Git is installed on your system.
 
