@@ -2,6 +2,8 @@
 
 This Step has two, what are hopefully simple, things for you to do.
 
+## Open Visual Studio Code
+
 First, use Visual Studio Code to open the inet4031-module1-introduction folder that you cloned using Git in Step 3.  It should look like this:
 
 <img width="1176" alt="Screenshot 2024-11-20 at 5 01 04 PM" src="https://github.com/user-attachments/assets/6fb46201-72e9-42a9-ad73-1506e09e123b">
@@ -18,11 +20,11 @@ Add a screenshot to your document.  It should look like this:
 
 <br><br>
 
+## Run the Python code
+
 Now open a terminal and navigate to the repository.  You should see something like this (Windows will be similar)
 
 <img width="906" alt="Screenshot 2024-11-20 at 5 06 56 PM" src="https://github.com/user-attachments/assets/ce840ce0-cf5d-45d4-94f7-7422ea81731d">
-
-Run the Python code.  
 
 **Mac**
 
@@ -33,13 +35,17 @@ python3 user-processing.py
 ```
 
 **Windows**
-![pythonpath](https://github.com/user-attachments/assets/7d84f2a0-d4cb-4172-b96f-ec582f966da7)
 
-You might not have Python installed.  If it is not installed got to the [Python Website](python.org)
+You might not have Python installed.  If it is not installed go to the [Python Website](python.org)
 
 Download the installer and run it.
 
-MAKE SURE you select the "Add PYTHON to PATH" option.  Othewise you'll have issues.
+MAKE SURE you select the "Add python.exe to PATH" option.  Check that box, othewise you'll have issues.
+
+![pythonpath](https://github.com/user-attachments/assets/7d84f2a0-d4cb-4172-b96f-ec582f966da7)
+
+
+
 
 
 
