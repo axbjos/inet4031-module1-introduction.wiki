@@ -20,7 +20,7 @@ This will work identically on a Mac or Windows PC.  In the screen shots below Ma
 
 <img width="1020" alt="Screenshot 2024-11-20 at 3 32 14 PM" src="https://github.com/user-attachments/assets/e4c1758f-8470-461c-bab8-08ae28705a75">
 
-### Lab 1 - Step 4 - Submission #1
+### LAB 1 - STEP 4 - SUBMISSION #3
 
 Take a screenshot on your machine, similar to what you see above that shows the successful clone of the repo, and add it to your document. 
 
