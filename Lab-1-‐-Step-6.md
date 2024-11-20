@@ -8,6 +8,8 @@ First, use Visual Studio Code to open the inet4031-module1-introduction folder t
 
 Open two tabs side by side in Visual Studio Code. One for the user-processing.py file and another for the list-of-users.html
 
-It should look like this:
+### LAB 1 - STEP 6 - SUBMISSION ITEM #6
+
+Add a screenshot to your document.  It should look like this:
 
 <img width="1175" alt="Screenshot 2024-11-20 at 5 02 43 PM" src="https://github.com/user-attachments/assets/66d2a39f-750f-48e6-87ff-8fafb5ed551d">
