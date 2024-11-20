@@ -14,4 +14,4 @@ Update your GitHub:
 - Only display your Email or a Personal website if you want to.  There is no course requirement to do so.
 - Edit your GitHub's main page README file.  Notice that the Instructor has a list of things display.  A hello, things he is interested - in, things he is interested in collaborating with others on, etc.  Consider adding some stuff to this section.  Don't post stuff like "I really want a job bad". That makes you look sad and lonely.
 
-The instructor will use the GitHub link you submitted for Step 1 to review your GitHub home page.
+**The instructor will use the GitHub link you submitted for Step 1 to review your GitHub home page.**
