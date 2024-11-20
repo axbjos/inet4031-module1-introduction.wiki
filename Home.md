@@ -7,6 +7,7 @@ In this first technical activity we are simply going to make sure that you are a
 
 - Create a GitHub account (you may have already done this)
 - Make your GitHub look professional (you may have already done this)
+- Install Git on your laptop or desktop computer.
 - Clone an instructor's GitHub repository (simple say "repo" though)
 - Create you own repo and sync code between your computer and GitHub
 
