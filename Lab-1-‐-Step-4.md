@@ -20,7 +20,11 @@ This will work identically on a Mac or Windows PC.  In the screen shots below Ma
 
 <img width="1020" alt="Screenshot 2024-11-20 at 3 32 14 PM" src="https://github.com/user-attachments/assets/e4c1758f-8470-461c-bab8-08ae28705a75">
 
-## Where Am I
+**Step 4 - Submission #1** 
+
+Take a screenshot on your machine, similar to what you see above that shows the successful clone of the repo, and add it to your document. 
+
+## Where Am I?
 
 So far we've installed Git and used it to clone one of the instructors repos.  Cloning copies a repo from GitHub to your laptop...so where is it?  
 
@@ -37,6 +41,63 @@ Mac
 Windows
 
 ![pwdcommand](https://github.com/user-attachments/assets/66401a4f-ba27-4872-acde-17aae3b85f9f)
+
+
+Notice that while there are difference, the response to the command on Mac and Windows is very similar.
+
+The output of the "pwd" command prints out what your "present working directory" is.
+
+On the Mac it is (remember your specific info will be different - unless you too are jaxberg:
+
+**Mac**
+/Users/jaxberg
+
+**Windows**
+
+C:\Users\jaxberg
+
+Mac and Windows command lines use slightly different syntax.  Notice the difference in direction of the **slashes** the forward slash: / and the backslash \.
+
+The slashes indicate where in the filesystem of the computer you are in.  Remember that one of the responsibilities of a computer system is to manage the storage of files.
+
+## Home Directories
+
+You are probably familiar with the term "Folder."  Folder are groupings of files on your computer.
+
+Folders:
+
+<img width="907" alt="Screenshot 2024-11-20 at 3 43 27 PM" src="https://github.com/user-attachments/assets/29e23990-b156-4caf-9c42-91e10d671a00">
+
+You've no doubt used the "Finder" on your Mac or the "File Explorer" on your Windows PC to find a file or save a file or whatever.
+
+We can view the same information on the command line.  For example, in the above screenshot we see a bunch of folders.  There are all in MY user's folder on this Mac.
+
+Here is the same view on the command line:
+
+<img width="919" alt="Screenshot 2024-11-20 at 3 46 41 PM" src="https://github.com/user-attachments/assets/f4065194-f574-4072-990f-86a7121f80e8">
+
+Notice that you see the same stuff in both pics.  In the GUI we see the Applications folder, Movies, Music, Downloads, etc.
+
+In the command line we see the same thing: Applications folder, Movies, Music, Downloads, etc.
+
+The GUI and Command Line are two views to the same stuff.
+
+We do use different terminology though...
+
+- GUI - groupings of files are called "Folders"
+
+- Command Line - groupings of files are called "Directories"
+
+
+**Step 4 - Submission #2**
+
+Use the File Explorer (Windows) or the Finder (Mac) to locate your "home" folder.  Take a screenshot.  Do you see the Folder/Directory of the Repository you cloned using git?  You should.
+
+Examples:
+
+
+
+
 
 
 
