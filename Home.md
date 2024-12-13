@@ -1,4 +1,4 @@
-# Welcome to the first INET 4031 Technical Lab.
+# INET 4031 Module 1 Lab 1.
 
 In this first technical activity we are simply going to make sure that you are able to use some of tools typically used by System and Cloud Administrators.
 
