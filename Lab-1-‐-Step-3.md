@@ -70,3 +70,4 @@ If you get "stuff back" where git is showing you all of its options - you are go
 
 ![gitworks](https://github.com/user-attachments/assets/aecf159d-9246-45c9-a9ae-6ee0d97b22f2)
 
+## There is nothing to submit for this step, but you must complete the steps to proceed.
