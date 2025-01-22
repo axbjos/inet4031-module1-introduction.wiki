@@ -22,7 +22,7 @@ This will work identically on a Mac or Windows PC.  In the screen shots below Ma
 
 ### LAB 1 - STEP 4 - SUBMISSION ITEM #3
 
-Take a screenshot on your machine, similar to what you see above that shows the successful clone of the repo, and add it to your document. 
+Take a screenshot similar to what you see in the picture above that shows the successful clone of the repo, and add it to the submission document. 
 
 ## Where Am I?
 
